@@ -46,3 +46,4 @@ echo hello questionnaire > questionnaire.sh
 echo echo hello questionnaire > questionnaire.sh
 sh questionnaire.sh
 bash questionnaire.sh
+which bash
