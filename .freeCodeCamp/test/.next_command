@@ -536,3 +536,4 @@ echo $VAR
 [[ $VAR == "hello world" ]]
 [[ $VAR =~ \?$ ]]
 [[ test? =~ \?$ ]]
+[[ $QUESTION =~ \?$ ]]
