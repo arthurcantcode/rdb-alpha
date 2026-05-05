@@ -526,3 +526,4 @@ test
 help [[
 [[ hello == hello ]]
 [[ hello == world ]]
+[[ hello =~ el ]]
