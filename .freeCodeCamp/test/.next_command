@@ -415,3 +415,4 @@ printenv
 echo LANG
 ./bingo.sh
 echo $LANG
+declare -p
