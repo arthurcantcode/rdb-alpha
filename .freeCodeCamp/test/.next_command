@@ -516,3 +516,4 @@ echo $6
 help
 man function
 help function
+./fortune.sh
