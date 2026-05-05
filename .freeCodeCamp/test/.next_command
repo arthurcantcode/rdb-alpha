@@ -532,3 +532,4 @@ help [[
 [[ "hello world" =~ ^h.+d$ ]]
 __vsc_prompt_cmd_original
 VAR="hello world"
+echo $VAR
