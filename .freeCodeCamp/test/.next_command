@@ -315,3 +315,4 @@ help
 help if
 help if
 help [[ expression ]]
+help test
