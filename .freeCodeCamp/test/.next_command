@@ -337,3 +337,5 @@ ls --color=auto
 __vsc_prompt_cmd_original
 ls --color=auto -y
 ls --color=auto -y
+__vsc_prompt_cmd_original
+help test
