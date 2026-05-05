@@ -416,3 +416,5 @@ echo LANG
 ./bingo.sh
 echo $LANG
 declare -p
+echo $RNADOM
+echo $RANDOM
