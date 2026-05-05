@@ -350,3 +350,5 @@ __vsc_prompt_cmd_original
 ./countdown.sh 1
 ./countdown.sh -1
 help
+clear
+./countdown.sh 10
