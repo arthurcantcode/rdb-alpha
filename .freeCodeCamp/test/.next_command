@@ -433,3 +433,4 @@ __vsc_prompt_cmd_original
 $i
 $I
 ((I += 10 ))
+echo $I
