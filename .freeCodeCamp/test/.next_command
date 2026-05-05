@@ -513,3 +513,4 @@ declare -p ARR
 RESPONSES=("Yes" "No" "Maybe" "Outlook good" "Don't count on it" "Ask again later")
 echo $6
 ./fortune.sh
+help
