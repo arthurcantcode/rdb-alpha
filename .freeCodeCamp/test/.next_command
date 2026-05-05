@@ -341,3 +341,4 @@ __vsc_prompt_cmd_original
 help test
 [[ -a countdown.sh ]]
 [[ -a bad_file.txt ]]
+[[ -x countdown.sh ]]
