@@ -304,3 +304,5 @@ __vsc_prompt_cmd_original
 __vsc_prompt_cmd_original
 help if
 ./countdown.sh arg1 arg2 arg3
+__vsc_prompt_cmd_original
+./countdown.sh arg3
