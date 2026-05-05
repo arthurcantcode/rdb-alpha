@@ -549,3 +549,5 @@ help
 help type
 type echo
 type read
+tipe if
+type if
