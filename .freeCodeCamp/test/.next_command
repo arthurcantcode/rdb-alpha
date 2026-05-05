@@ -427,3 +427,9 @@ echo $I
 (( I++ ))
 echo $I
 help let
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+$i
+$I
+((I += 10 ))
