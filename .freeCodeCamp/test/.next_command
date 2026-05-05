@@ -142,3 +142,4 @@ ls --color=auto
 ./questionnaire.sh
 echo "ls -1" > questionnaire.sh
 ./questionnaire.sh
+./questionnaire.sh
