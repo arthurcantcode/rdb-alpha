@@ -140,3 +140,5 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 /.questionnaire.sh
 ls --color=auto
 ./questionnaire.sh
+echo "ls -1" > questionnaire.sh
+./questionnaire.sh
