@@ -295,3 +295,5 @@ chmod +x countdown.sh
 ./countdown.sh arg1 arg2 arg3
 ./countdown.sh echo
 ./countdown.sh echo arg1
+__vsc_prompt_cmd_original
+./countdown.sh arg1 arg2 arg3
