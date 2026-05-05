@@ -514,3 +514,5 @@ RESPONSES=("Yes" "No" "Maybe" "Outlook good" "Don't count on it" "Ask again late
 echo $6
 ./fortune.sh
 help
+man function
+help function
