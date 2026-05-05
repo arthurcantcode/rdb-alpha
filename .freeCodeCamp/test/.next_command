@@ -353,3 +353,5 @@ help
 clear
 ./countdown.sh 10
 help
+clear
+ls --color=auto /
