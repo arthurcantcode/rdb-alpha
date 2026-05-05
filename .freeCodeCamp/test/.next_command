@@ -356,3 +356,5 @@ help
 clear
 ls --color=auto /
 ls --color=auto /bin
+man sleep
+__vsc_prompt_cmd_original
